@@ -1,6 +1,7 @@
 ### General
 - [[Home]]
 ### User
+- [[Settings GUI]]
 - [[Configs]]
 ### Developer
 #### Frontend
