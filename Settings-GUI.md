@@ -1,6 +1,6 @@
 In Quiver, configurable settings are added for most of the easily configurable settings. These can be changed through a GUI (added via [Sniffle's SettingsGUI plugin](https://github.com/DeflatedPickle/sniffle/tree/master/settingsgui)), which will be detailed here, or through more unintuitive text files ([part of Haruhi](https://github.com/DeflatedPickle/haruhi/blob/master/src/main/kotlin/com/deflatedpickle/haruhi/util/ConfigUtil.kt), used for the Settings GUI), explained in [[Settings Files]]
 
-# Setting the Settings on the Right Track
+# Opening the GUI
 To open the settings file, one can go to `File` -> `Settings`, from the menu bar;
 
 ![settings](https://user-images.githubusercontent.com/24986480/122293346-d3730180-ceee-11eb-94e7-284af12a56d6.png)
