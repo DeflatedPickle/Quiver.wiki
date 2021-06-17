@@ -52,8 +52,6 @@ The text viewer plugin allows the user to define the theme used for the [editor]
 
 Mirrors [`ZipParameters`](https://github.com/srikanth-lingala/zip4j/blob/master/src/main/java/net/lingala/zip4j/model/ZipParameters.java) for the underlying call to Zip4J
 
-## File Comment
-
 # Swing Settings
 
 ![swing settings](https://user-images.githubusercontent.com/24986480/122328948-78f69700-cf28-11eb-9677-25216b69b64f.png)
